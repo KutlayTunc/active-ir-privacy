@@ -2,7 +2,7 @@
 
 **Last updated:** [31/12/2025]
 
-This Privacy Policy explains how the **Active IR VR Module** handles user data and permissions.
+This Privacy Policy explains how the **Active IR** handles user data and permissions.
 
 ## 1. User Accounts and Authentication
 The application allows users to access training content in two ways:
